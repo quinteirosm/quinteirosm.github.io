@@ -1,0 +1,58 @@
+# robots.txt for quinteirosm.github.io and every project site under it (/portfolio/, /portfolio-staging/).
+# Crawlers only read robots.txt at the root of a domain, so this file is the one that counts.
+# The crawler lists come from [params.protection] in the portfolio's hugo.toml
+# (https://github.com/quinteirosm/portfolio): keep both in sync.
+# AI crawlers: this site may not be collected for AI training or AI answers.
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Diffbot
+User-agent: Timpibot
+User-agent: YouBot
+User-agent: ImagesiftBot
+User-agent: img2dataset
+User-agent: Omgilibot
+User-agent: Webzio-Extended
+User-agent: PanguBot
+User-agent: Kangaroo Bot
+Disallow: /
+
+# SEO and data-mining crawlers.
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: DataForSeoBot
+User-agent: BLEXBot
+User-agent: Barkrowler
+User-agent: SeekportBot
+User-agent: Scrapy
+User-agent: magpie-crawler
+Disallow: /
+
+# Search engines and everyone else: the portfolio is open, the test copy is not.
+User-agent: *
+Disallow: /portfolio-staging/
+Allow: /
+
+Sitemap: https://quinteirosm.github.io/portfolio/sitemap.xml
